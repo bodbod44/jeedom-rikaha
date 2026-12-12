@@ -3,7 +3,7 @@
     "name" : "rikaha",
     "description" : "Plugin de monitoring poêles Rika",
     "licence" : "AGPL",
-    "author" : "OpenHomeAutomation (repris par bodbod44)",
+    "author" : "OpenHomeAutomation (repris par bodbod44, améliorations LTPE51)",
     "require" : "3.2",
     "category" : "monitoring",
     "hasDependency" : false,

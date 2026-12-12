@@ -2104,6 +2104,291 @@ class rikaha extends eqLogic {
           'unite'=>'%',
           'order'=>99
         ),
+        //Set heatingTimeMon1 (plage 1 du lundi) - LTPE51 2026
+        'local_setheatingTimeMon1'=>array(
+          'name'=>__('Modifier plage 1 lundi', __FILE__),
+          'id'=>'local_setheatingTimeMon1',
+          'parent'=>'0',
+          'type'=>'action',
+          'subtype'=>'message',
+          'message_placeholder'=> __('HHMMHHMM (ex. 06000900), 00000000 = aucune', __FILE__),
+          'title_disable'=> 1,
+          'historized'=>0,
+          'visible'=>0,
+          'configuration'=>array(array('k1'=>'actionCmd', 'k2'=>'setheatingTime'),array('k1'=>'stovekey', 'k2'=>'heatingTimeMon1')),
+          'unite'=>'',
+          'order'=>99
+        ),
+        //Set heatingTimeMon2 (plage 2 du lundi) - LTPE51 2026
+        'local_setheatingTimeMon2'=>array(
+          'name'=>__('Modifier plage 2 lundi', __FILE__),
+          'id'=>'local_setheatingTimeMon2',
+          'parent'=>'0',
+          'type'=>'action',
+          'subtype'=>'message',
+          'message_placeholder'=> __('HHMMHHMM (ex. 06000900), 00000000 = aucune', __FILE__),
+          'title_disable'=> 1,
+          'historized'=>0,
+          'visible'=>0,
+          'configuration'=>array(array('k1'=>'actionCmd', 'k2'=>'setheatingTime'),array('k1'=>'stovekey', 'k2'=>'heatingTimeMon2')),
+          'unite'=>'',
+          'order'=>99
+        ),
+        //Set heatingTimeTue1 (plage 1 du mardi) - LTPE51 2026
+        'local_setheatingTimeTue1'=>array(
+          'name'=>__('Modifier plage 1 mardi', __FILE__),
+          'id'=>'local_setheatingTimeTue1',
+          'parent'=>'0',
+          'type'=>'action',
+          'subtype'=>'message',
+          'message_placeholder'=> __('HHMMHHMM (ex. 06000900), 00000000 = aucune', __FILE__),
+          'title_disable'=> 1,
+          'historized'=>0,
+          'visible'=>0,
+          'configuration'=>array(array('k1'=>'actionCmd', 'k2'=>'setheatingTime'),array('k1'=>'stovekey', 'k2'=>'heatingTimeTue1')),
+          'unite'=>'',
+          'order'=>99
+        ),
+        //Set heatingTimeTue2 (plage 2 du mardi) - LTPE51 2026
+        'local_setheatingTimeTue2'=>array(
+          'name'=>__('Modifier plage 2 mardi', __FILE__),
+          'id'=>'local_setheatingTimeTue2',
+          'parent'=>'0',
+          'type'=>'action',
+          'subtype'=>'message',
+          'message_placeholder'=> __('HHMMHHMM (ex. 06000900), 00000000 = aucune', __FILE__),
+          'title_disable'=> 1,
+          'historized'=>0,
+          'visible'=>0,
+          'configuration'=>array(array('k1'=>'actionCmd', 'k2'=>'setheatingTime'),array('k1'=>'stovekey', 'k2'=>'heatingTimeTue2')),
+          'unite'=>'',
+          'order'=>99
+        ),
+        //Set heatingTimeWed1 (plage 1 du mercredi) - LTPE51 2026
+        'local_setheatingTimeWed1'=>array(
+          'name'=>__('Modifier plage 1 mercredi', __FILE__),
+          'id'=>'local_setheatingTimeWed1',
+          'parent'=>'0',
+          'type'=>'action',
+          'subtype'=>'message',
+          'message_placeholder'=> __('HHMMHHMM (ex. 06000900), 00000000 = aucune', __FILE__),
+          'title_disable'=> 1,
+          'historized'=>0,
+          'visible'=>0,
+          'configuration'=>array(array('k1'=>'actionCmd', 'k2'=>'setheatingTime'),array('k1'=>'stovekey', 'k2'=>'heatingTimeWed1')),
+          'unite'=>'',
+          'order'=>99
+        ),
+        //Set heatingTimeWed2 (plage 2 du mercredi) - LTPE51 2026
+        'local_setheatingTimeWed2'=>array(
+          'name'=>__('Modifier plage 2 mercredi', __FILE__),
+          'id'=>'local_setheatingTimeWed2',
+          'parent'=>'0',
+          'type'=>'action',
+          'subtype'=>'message',
+          'message_placeholder'=> __('HHMMHHMM (ex. 06000900), 00000000 = aucune', __FILE__),
+          'title_disable'=> 1,
+          'historized'=>0,
+          'visible'=>0,
+          'configuration'=>array(array('k1'=>'actionCmd', 'k2'=>'setheatingTime'),array('k1'=>'stovekey', 'k2'=>'heatingTimeWed2')),
+          'unite'=>'',
+          'order'=>99
+        ),
+        //Set heatingTimeThu1 (plage 1 du jeudi) - LTPE51 2026
+        'local_setheatingTimeThu1'=>array(
+          'name'=>__('Modifier plage 1 jeudi', __FILE__),
+          'id'=>'local_setheatingTimeThu1',
+          'parent'=>'0',
+          'type'=>'action',
+          'subtype'=>'message',
+          'message_placeholder'=> __('HHMMHHMM (ex. 06000900), 00000000 = aucune', __FILE__),
+          'title_disable'=> 1,
+          'historized'=>0,
+          'visible'=>0,
+          'configuration'=>array(array('k1'=>'actionCmd', 'k2'=>'setheatingTime'),array('k1'=>'stovekey', 'k2'=>'heatingTimeThu1')),
+          'unite'=>'',
+          'order'=>99
+        ),
+        //Set heatingTimeThu2 (plage 2 du jeudi) - LTPE51 2026
+        'local_setheatingTimeThu2'=>array(
+          'name'=>__('Modifier plage 2 jeudi', __FILE__),
+          'id'=>'local_setheatingTimeThu2',
+          'parent'=>'0',
+          'type'=>'action',
+          'subtype'=>'message',
+          'message_placeholder'=> __('HHMMHHMM (ex. 06000900), 00000000 = aucune', __FILE__),
+          'title_disable'=> 1,
+          'historized'=>0,
+          'visible'=>0,
+          'configuration'=>array(array('k1'=>'actionCmd', 'k2'=>'setheatingTime'),array('k1'=>'stovekey', 'k2'=>'heatingTimeThu2')),
+          'unite'=>'',
+          'order'=>99
+        ),
+        //Set heatingTimeFri1 (plage 1 du vendredi) - LTPE51 2026
+        'local_setheatingTimeFri1'=>array(
+          'name'=>__('Modifier plage 1 vendredi', __FILE__),
+          'id'=>'local_setheatingTimeFri1',
+          'parent'=>'0',
+          'type'=>'action',
+          'subtype'=>'message',
+          'message_placeholder'=> __('HHMMHHMM (ex. 06000900), 00000000 = aucune', __FILE__),
+          'title_disable'=> 1,
+          'historized'=>0,
+          'visible'=>0,
+          'configuration'=>array(array('k1'=>'actionCmd', 'k2'=>'setheatingTime'),array('k1'=>'stovekey', 'k2'=>'heatingTimeFri1')),
+          'unite'=>'',
+          'order'=>99
+        ),
+        //Set heatingTimeFri2 (plage 2 du vendredi) - LTPE51 2026
+        'local_setheatingTimeFri2'=>array(
+          'name'=>__('Modifier plage 2 vendredi', __FILE__),
+          'id'=>'local_setheatingTimeFri2',
+          'parent'=>'0',
+          'type'=>'action',
+          'subtype'=>'message',
+          'message_placeholder'=> __('HHMMHHMM (ex. 06000900), 00000000 = aucune', __FILE__),
+          'title_disable'=> 1,
+          'historized'=>0,
+          'visible'=>0,
+          'configuration'=>array(array('k1'=>'actionCmd', 'k2'=>'setheatingTime'),array('k1'=>'stovekey', 'k2'=>'heatingTimeFri2')),
+          'unite'=>'',
+          'order'=>99
+        ),
+        //Set heatingTimeSat1 (plage 1 du samedi) - LTPE51 2026
+        'local_setheatingTimeSat1'=>array(
+          'name'=>__('Modifier plage 1 samedi', __FILE__),
+          'id'=>'local_setheatingTimeSat1',
+          'parent'=>'0',
+          'type'=>'action',
+          'subtype'=>'message',
+          'message_placeholder'=> __('HHMMHHMM (ex. 06000900), 00000000 = aucune', __FILE__),
+          'title_disable'=> 1,
+          'historized'=>0,
+          'visible'=>0,
+          'configuration'=>array(array('k1'=>'actionCmd', 'k2'=>'setheatingTime'),array('k1'=>'stovekey', 'k2'=>'heatingTimeSat1')),
+          'unite'=>'',
+          'order'=>99
+        ),
+        //Set heatingTimeSat2 (plage 2 du samedi) - LTPE51 2026
+        'local_setheatingTimeSat2'=>array(
+          'name'=>__('Modifier plage 2 samedi', __FILE__),
+          'id'=>'local_setheatingTimeSat2',
+          'parent'=>'0',
+          'type'=>'action',
+          'subtype'=>'message',
+          'message_placeholder'=> __('HHMMHHMM (ex. 06000900), 00000000 = aucune', __FILE__),
+          'title_disable'=> 1,
+          'historized'=>0,
+          'visible'=>0,
+          'configuration'=>array(array('k1'=>'actionCmd', 'k2'=>'setheatingTime'),array('k1'=>'stovekey', 'k2'=>'heatingTimeSat2')),
+          'unite'=>'',
+          'order'=>99
+        ),
+        //Set heatingTimeSun1 (plage 1 du dimanche) - LTPE51 2026
+        'local_setheatingTimeSun1'=>array(
+          'name'=>__('Modifier plage 1 dimanche', __FILE__),
+          'id'=>'local_setheatingTimeSun1',
+          'parent'=>'0',
+          'type'=>'action',
+          'subtype'=>'message',
+          'message_placeholder'=> __('HHMMHHMM (ex. 06000900), 00000000 = aucune', __FILE__),
+          'title_disable'=> 1,
+          'historized'=>0,
+          'visible'=>0,
+          'configuration'=>array(array('k1'=>'actionCmd', 'k2'=>'setheatingTime'),array('k1'=>'stovekey', 'k2'=>'heatingTimeSun1')),
+          'unite'=>'',
+          'order'=>99
+        ),
+        //Set heatingTimeSun2 (plage 2 du dimanche) - LTPE51 2026
+        'local_setheatingTimeSun2'=>array(
+          'name'=>__('Modifier plage 2 dimanche', __FILE__),
+          'id'=>'local_setheatingTimeSun2',
+          'parent'=>'0',
+          'type'=>'action',
+          'subtype'=>'message',
+          'message_placeholder'=> __('HHMMHHMM (ex. 06000900), 00000000 = aucune', __FILE__),
+          'title_disable'=> 1,
+          'historized'=>0,
+          'visible'=>0,
+          'configuration'=>array(array('k1'=>'actionCmd', 'k2'=>'setheatingTime'),array('k1'=>'stovekey', 'k2'=>'heatingTimeSun2')),
+          'unite'=>'',
+          'order'=>99
+        ),
+        //Set all heating times at once - LTPE51 2026
+        'local_setheatingTimes'=>array(
+          'name'=>__('Modifier les plages horaires', __FILE__),
+          'id'=>'local_setheatingTimes',
+          'parent'=>'0',
+          'type'=>'action',
+          'subtype'=>'message',
+          'message_placeholder'=> __('Mon1=06000900;Mon2=17002200;... (seules les plages données sont modifiées)', __FILE__),
+          'title_disable'=> 1,
+          'historized'=>0,
+          'visible'=>0,
+          'configuration'=>array(array('k1'=>'actionCmd', 'k2'=>'setheatingTimes'),array('k1'=>'stovekey', 'k2'=>'heatingTimes')),
+          'unite'=>'',
+          'order'=>99
+        ),
+        //Set heatingTimesActiveForComfort - LTPE51 2026
+        'local_setheatingTimesActiveForComfort'=>array(
+          'name'=>__('Activer les plages horaires', __FILE__),
+          'id'=>'local_setheatingTimesActiveForComfort',
+          'parent'=>'0',
+          'type'=>'action',
+          'subtype'=>'message',
+          'message_placeholder'=> __('0=désactivées, 1=activées', __FILE__),
+          'title_disable'=> 1,
+          'historized'=>0,
+          'visible'=>0,
+          'configuration'=>array(array('k1'=>'actionCmd', 'k2'=>'setheatingTimesActiveForComfort'),array('k1'=>'stovekey', 'k2'=>'heatingTimesActiveForComfort')),
+          'unite'=>'',
+          'order'=>99
+        ),
+        //Set setBackTemperature (température de maintien, mode Confort) - LTPE51 2026
+        'local_setsetBackTemperature'=>array(
+          'name'=>__('Modifier la température de maintien', __FILE__),
+          'id'=>'local_setsetBackTemperature',
+          'parent'=>'0',
+          'type'=>'action',
+          'subtype'=>'message',
+          'message_placeholder'=> __('12 à 20 (°C)', __FILE__),
+          'title_disable'=> 1,
+          'historized'=>0,
+          'visible'=>0,
+          'configuration'=>array(array('k1'=>'actionCmd', 'k2'=>'setsetBackTemperature'),array('k1'=>'stovekey', 'k2'=>'setBackTemperature')),
+          'unite'=>'',
+          'order'=>99
+        ),
+        //Set frostProtectionActive - LTPE51 2026
+        'local_setfrostProtectionActive'=>array(
+          'name'=>__('Activer le hors gel', __FILE__),
+          'id'=>'local_setfrostProtectionActive',
+          'parent'=>'0',
+          'type'=>'action',
+          'subtype'=>'message',
+          'message_placeholder'=> __('0=désactivé, 1=activé', __FILE__),
+          'title_disable'=> 1,
+          'historized'=>0,
+          'visible'=>0,
+          'configuration'=>array(array('k1'=>'actionCmd', 'k2'=>'setfrostProtectionActive'),array('k1'=>'stovekey', 'k2'=>'frostProtectionActive')),
+          'unite'=>'',
+          'order'=>99
+        ),
+        //Set frostProtectionTemperature - LTPE51 2026
+        'local_setfrostProtectionTemperature'=>array(
+          'name'=>__('Modifier la température hors gel', __FILE__),
+          'id'=>'local_setfrostProtectionTemperature',
+          'parent'=>'0',
+          'type'=>'action',
+          'subtype'=>'message',
+          'message_placeholder'=> __('4 à 10 (°C)', __FILE__),
+          'title_disable'=> 1,
+          'historized'=>0,
+          'visible'=>0,
+          'configuration'=>array(array('k1'=>'actionCmd', 'k2'=>'setfrostProtectionTemperature'),array('k1'=>'stovekey', 'k2'=>'frostProtectionTemperature')),
+          'unite'=>'',
+          'order'=>99
+        ),
         //Set convectionFan2Level
         'local_setconvectionFan2Level'=>array(
           'name'=>__("Modif degré de convection MultiAir 2", __FILE__),
@@ -2877,8 +3162,48 @@ class rikaha extends eqLogic {
         'revision'                      => ''
       );
 
+      // Plages horaires (LTPE51, 2026) : envoyées seulement quand on modifie une plage,
+      // pour ne rien changer au comportement des autres commandes
+      $heatingKeys=array();
+      foreach(array('Mon','Tue','Wed','Thu','Fri','Sat','Sun') as $day){
+        $heatingKeys[]='heatingTime'.$day.'1';
+        $heatingKeys[]='heatingTime'.$day.'2';
+      }
+      $heatingChanges=array();
+      if($stovekey=='heatingTimes' || in_array($stovekey, $heatingKeys)){
+        foreach($heatingKeys as $hk){
+          $stoveStructure[$hk]='';
+        }
+        $raw=is_array($_options) ? (isset($_options['message']) ? $_options['message'] : '') : $_options;
+        $raw=trim($raw);
+        if($stovekey=='heatingTimes'){
+          // format : Mon1=06000900;Tue2=00000000;...
+          foreach(preg_split('/[;,\s]+/', $raw) as $pair){
+            if(trim($pair)==''){ continue; }
+            $kv=explode('=', $pair, 2);
+            $hk='heatingTime'.ucfirst(strtolower(substr(trim($kv[0]),0,3))).substr(trim($kv[0]),3);
+            if(count($kv)!=2 || in_array($hk, $heatingKeys)===false){
+              log::add('rikaha', 'debug',  __METHOD__.'(ln '.__LINE__.')'.' bad heatingTimes item: '. $pair);
+              throw new Exception(__('Plage horaire invalide, format attendu : Mon1=06000900;Mon2=17002200',__FILE__));
+            }
+            $heatingChanges[$hk]=trim($kv[1]);
+          }
+        }else{
+          $heatingChanges[$stovekey]=$raw;
+        }
+        if(count($heatingChanges)==0){
+          throw new Exception(__('Aucune plage horaire à modifier',__FILE__));
+        }
+        foreach($heatingChanges as $hk => $hv){
+          if($this->checkHeatingTime($hv)===false){
+            log::add('rikaha', 'debug',  __METHOD__.'(ln '.__LINE__.')'.' bad heating time '. $hk .'='. $hv);
+            throw new Exception(__('Plage horaire invalide (HHMMHHMM attendu, ex. 06000900) : ',__FILE__).$hk);
+          }
+        }
+      }
+
       // Check value
-      if(array_key_exists($stovekey, $stoveStructure)===false){
+      if($stovekey!='heatingTimes' && array_key_exists($stovekey, $stoveStructure)===false){
         log::add('rikaha', 'debug',  __METHOD__.'(ln '.__LINE__.')'.' key: '. $stovekey .' not found in allowed structure');
         throw new Exception(__('Action impossible à réaliser sur votre poêle, merci de consulter vos logs en mode debug',__FILE__));
       }
@@ -2894,7 +3219,11 @@ class rikaha extends eqLogic {
       }
 
       // set value
-      if(is_array($_options)===true){
+      if(count($heatingChanges)>0){
+        foreach($heatingChanges as $hk => $hv){
+          $stoveStructure[$hk]=$hv;
+        }
+      }elseif(is_array($_options)===true){
         foreach(array_keys($_options) as $key){
           switch ($key) {
             case 'message':
@@ -2905,6 +3234,22 @@ class rikaha extends eqLogic {
         }
       }else{
         $stoveStructure[$stovekey]=trim($_options);
+      }
+
+      // limites acceptées par le poêle (identiques à Firenet) - LTPE51 2026
+      $limits=array(
+        'setBackTemperature'         => array(12, 20),
+        'frostProtectionTemperature' => array(4, 10),
+        'frostProtectionActive'      => array(0, 1),
+        'heatingTimesActiveForComfort' => array(0, 1)
+      );
+      if(isset($limits[$stovekey])){
+        $v=trim($stoveStructure[$stovekey]);
+        if(preg_match('/^\d+$/', $v)!==1 || (int)$v<$limits[$stovekey][0] || (int)$v>$limits[$stovekey][1]){
+          log::add('rikaha', 'debug',  __METHOD__.'(ln '.__LINE__.')'.' bad value for '. $stovekey .': '. $v);
+          throw new Exception(__('Valeur refusée pour ',__FILE__).$stovekey.' : '.$v.' ('.$limits[$stovekey][0].' à '.$limits[$stovekey][1].')');
+        }
+        $stoveStructure[$stovekey]=(int)$v;
       }
 
       // translate
@@ -2926,6 +3271,10 @@ class rikaha extends eqLogic {
               $stoveStructure[$key]=50;
             }
             break ;
+        }
+        // plages : stockées en numérique dans Jeedom (zéros de tête perdus), Rika attend 8 chiffres
+        if(strpos($key, 'heatingTime')===0 && $key!='heatingTimesActiveForComfort' && is_numeric(trim($stoveStructure[$key]))){
+          $stoveStructure[$key]=str_pad(trim($stoveStructure[$key]), 8, '0', STR_PAD_LEFT);
         }
       }
 
@@ -2962,6 +3311,15 @@ class rikaha extends eqLogic {
       //$this->getInfo();
 
       return true ;
+    }
+
+    // HHMMHHMM : début et fin, heures 00-24, minutes 00-59 ; 00000000 = plage non utilisée (LTPE51, 2026)
+    private function checkHeatingTime($value){
+      $value=str_pad(trim($value), 8, '0', STR_PAD_LEFT);
+      if(preg_match('/^(\d{2})(\d{2})(\d{2})(\d{2})$/', $value, $m)!==1){ return false; }
+      if((int)$m[1]>24 || (int)$m[3]>24 || (int)$m[2]>59 || (int)$m[4]>59){ return false; }
+      if(((int)$m[1]==24 && (int)$m[2]>0) || ((int)$m[3]==24 && (int)$m[4]>0)){ return false; }
+      return true;
     }
 
     public function calcTankLevel(){
@@ -3574,6 +3932,12 @@ class rikahaCmd extends cmd {
           case 'setconvectionFan2Active':
           case 'setconvectionFan2Area':
           case 'setconvectionFan2Level':
+          case 'setheatingTime':
+          case 'setheatingTimes':
+          case 'setheatingTimesActiveForComfort':
+          case 'setsetBackTemperature':
+          case 'setfrostProtectionActive':
+          case 'setfrostProtectionTemperature':
             if($this->getEqLogic()->setStove($this->getConfiguration('stovekey'), $_options, false)===true){
               sleep(5);
               $this->getEqLogic()->getInfo();
