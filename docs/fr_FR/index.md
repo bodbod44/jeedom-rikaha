@@ -55,7 +55,8 @@ Vous pouvez me contacter afin d'ajouter d'autres modèles à la liste
 **Activation**
 
 Une seule action, vous devez cliquer sur _Activer_.
-Le plugin est planifié toutes les 30 mn.
+Les données sont récupérées par la tâche **cron** du plugin (Plugins → Gestion des plugins → Rikaha → Fonctionnalités : cron sur _Oui_, case _Activer_ cochée).
+La fréquence se règle ensuite dans chaque équipement, champ **Fréquence de rafraîchissement** : Off, 1, 2, 5, 10 (par défaut), 15, 20 ou 30 minutes.
 
 ![rikaha-config2](../images/rikaha_config2.png)
 
@@ -81,3 +82,30 @@ N'oubliez pas de sauvegarder !
 Félicitation, vous avez terminé la configuration.
 
 Vous pouvez actualiser manuellement les informations en cliquant sur l'icone située en haut à droite du widget.
+
+# Modifier les plages horaires
+
+Le poêle accepte 2 plages horaires par jour (comme sur le site Firenet). Elles sont lues dans les commandes info `heatingTimeMon1` … `heatingTimeSun2`, et se modifient avec les commandes action suivantes (message) :
+
+| Commande | Message attendu | Exemple |
+|---|---|---|
+| Modifier plage 1 lundi … Modifier plage 2 dimanche | `HHMMHHMM` (début puis fin) | `06000900` = 6h00 → 9h00 |
+| Modifier les plages horaires | liste `JourN=HHMMHHMM` séparée par `;` | `Mon1=06000900;Mon2=17002200;Sat1=08002230` |
+| Activer les plages horaires | `1` = activées, `0` = désactivées | `1` |
+
+- `00000000` vide une plage.
+- Jours : `Mon`, `Tue`, `Wed`, `Thu`, `Fri`, `Sat`, `Sun` ; plage `1` ou `2`.
+- Avec « Modifier les plages horaires », seules les plages citées sont changées : pratique pour recopier un jour sur toute la semaine en un seul envoi.
+- Les heures sont vérifiées avant l'envoi (heures 00 à 24, minutes 00 à 59) : une valeur incorrecte est refusée et rien n'est envoyé au poêle.
+
+# Température de maintien et hors gel
+
+| Commande | Message attendu | Rôle |
+|---|---|---|
+| Modifier la température de maintien | `12` à `20` | En mode Confort, température gardée en dehors des plages horaires |
+| Activer le hors gel | `1` = activé, `0` = désactivé | Le poêle se rallume si la pièce descend sous la température hors gel |
+| Modifier la température hors gel | `4` à `10` | Seuil du hors gel |
+
+Une valeur en dehors de ces limites (celles de Firenet) est refusée et rien n'est envoyé au poêle.
+
+Après la mise à jour du plugin, **sauvegardez votre équipement** pour créer ces nouvelles commandes.

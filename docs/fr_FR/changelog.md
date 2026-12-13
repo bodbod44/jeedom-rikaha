@@ -4,6 +4,19 @@ Vous retrouverez le détail complet des mises à jour sur https://github.com/bod
 
 Liste des évolutions majeures de la version courante :
 
+# 12/12/2026 (beta) — LTPE51
+- Modification des plages horaires du poêle depuis Jeedom (jusqu'ici en lecture seule) :
+  - 14 commandes action « Modifier plage 1/2 [jour] » (message HHMMHHMM, ex. 06000900 ; 00000000 = plage non utilisée)
+  - commande « Modifier les plages horaires » pour en changer plusieurs en un seul envoi (ex. Mon1=06000900;Sat2=18002330 ; les plages non citées ne changent pas)
+  - commande « Activer les plages horaires » (0 = désactivées, 1 = activées)
+- Vérification des heures avant l'envoi (00-24 h, 00-59 min) et remise à 8 chiffres (Jeedom stocke les plages en numérique et perd les zéros de tête)
+- Les plages ne sont envoyées à Firenet que lorsqu'on modifie une plage : aucun changement pour les autres commandes
+- Nouvelles commandes action (comme sur Firenet) :
+  - « Modifier la température de maintien » (mode Confort, en dehors des plages) : 12 à 20 °C
+  - « Activer le hors gel » (0 / 1) et « Modifier la température hors gel » : 4 à 10 °C
+- Les valeurs hors limites sont refusées avant l'envoi
+- /!\ Après la mise à jour, sauvegarder l'équipement pour créer les nouvelles commandes
+
 # 23/01/2026 (beta)
 - Ajout des choix 1min et 2min pour la fréquence de rafraichissement
 
